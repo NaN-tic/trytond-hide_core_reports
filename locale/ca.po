@@ -1,0 +1,7 @@
+#
+msgid ""
+msgstr "Content-Type: text/plain; charset=utf-8\n"
+
+msgctxt "model:res.group,name:group_show_core_reports"
+msgid "Show Core Reports"
+msgstr "Mostra els informes bàsics"
